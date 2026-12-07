@@ -1,0 +1,67 @@
+body
+ {
+    background-image: url(contact.jpg);
+ }
+ .header
+             {
+                background: black;
+                padding: 0px;
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+                justify-content: space-around;
+                position: fixed;
+                top: 0;
+                width: 100%;
+                left: 0;
+             }
+             .child1
+             {
+                background: black;
+                font-style: italic;
+             }
+                a
+                {
+                    text-decoration: solid;
+                    color: white;
+                    font-size: 25px;
+                }
+                .child2
+                {
+                    background: black;
+                    font-style: italic;
+
+                }
+                .child3
+                {
+                    background: black;
+                    font-style: italic;
+                } 
+                .child4
+                {
+                    background: black;
+                    align-items: center;
+                }
+                .nandha
+                {
+                    margin: 200px;
+                    font-size: larger;
+                    color:rgb(244, 245, 247)
+                }
+                .nandha h1
+                { 
+                    font-size: 80px;
+                }
+                 .footer
+                {
+                    background:black ;
+                    text-align: center;
+                    position: fixed;
+                    width: 100%;
+                    bottom: 0;
+                    left: 0;
+                    font-style: italic;
+                   font-size: 25px;
+                    color:blue
+                }
+                   
